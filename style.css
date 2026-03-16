@@ -1,0 +1,61 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f6fb;
+}
+
+.dash{
+  text-align: center;
+  margin-top: 30px;
+}
+.container{
+  width:400px;
+  margin:50px auto;
+}
+
+.view-toggle{
+  display:flex;
+  background:#e9edf6;
+  border-radius:25px;
+  padding:5px;
+  justify-content:space-between;
+}
+
+.view-btn{
+  flex:1;
+  border:none;
+  background:none;
+  padding:10px;
+  cursor:pointer;
+  border-radius:20px;
+}
+
+.view-btn.active{
+  background:#2d5bff;
+  color:white;
+}
+
+.dropdown-container{
+  margin:20px 0;
+}
+
+select{
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+}
+
+.card{
+  background:white;
+  padding:15px;
+  margin-bottom:10px;
+  border-radius:10px;
+  display:flex;
+  justify-content:space-between;
+  box-shadow:0 1px 4px rgba(0,0,0,0.1);
+}
+
+.empty{
+  text-align:center;
+  margin-top:40px;
+  color:#666;
+}
